@@ -26,10 +26,6 @@
 - [Terms of use](https://gotzonza.github.io/gunship-war/terms.html)
 - [Full text for language models](https://gotzonza.github.io/gunship-war/llms-full.txt)
 
-## Español
-
-- [Portada](https://gotzonza.github.io/gunship-war/es/), [Ayuda](https://gotzonza.github.io/gunship-war/es/help.html), [Privacidad](https://gotzonza.github.io/gunship-war/es/privacy.html), [Términos](https://gotzonza.github.io/gunship-war/es/terms.html)
-
 Contact: hello@thenomadtracker.com
 
 ## Aircraft
