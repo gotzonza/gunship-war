@@ -129,4 +129,4 @@ An iPhone with iOS 17 or later, or an iPad with iPadOS 17 or later.
 
 ## Data handling (summary)
 
-No own servers, accounts or analytics. Progress stays on the device and, if enabled, in the player's iCloud. Google AdMob serves optional rewarded videos, preloaded in menus, with non-personalised ads; Google receives data such as IP address and device identifiers. See the privacy policy for the full text: https://gotzonza.github.io/gunship-war/privacy.html
+No own servers or accounts. Anonymous game data and errors are sent to PostHog (EU), on by default and switchable off in Settings, Game data. Progress stays on the device and, if enabled, in the player's iCloud. Google AdMob serves optional rewarded videos, preloaded in menus, with non-personalised ads; Google receives data such as IP address and device identifiers. See the privacy policy for the full text: https://gotzonza.github.io/gunship-war/privacy.html
