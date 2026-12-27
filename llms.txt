@@ -1,0 +1,33 @@
+# Gunship War: Drone Air Strike
+
+> Gunship War: Drone Air Strike is an air support and outpost defense game. You watch the battlefield through a black-and-white thermal camera and fire from an aircraft. For iPhone and iPad, free to play, offline. Coming soon to the App Store (not available yet). Fiction.
+
+## Facts
+
+- Platform: Gunship War is for iPhone and iPad with iOS or iPadOS 17 or later.
+- Release: Gunship War is coming soon to the App Store. It is not available yet.
+- Price: Gunship War is free to play, with optional in-app purchases: three coin packs and a one-time Double coins purchase.
+- Ads: There are no forced ads. Rewarded videos only play if you ask for one.
+- Offline: Gunship War is single player and can be played offline. Videos and purchases need a connection.
+- Battlefields: Gunship War has 11 battlefields, including a firing range for learning.
+- Waves: You hold each operation for 10 waves, and can then keep fighting for a record.
+- Difficulty: There are two difficulties, Normal and Hard. Hard pays 30% more coins.
+- Aircraft: There are four aircraft: a drone carrier and light, medium and heavy gunships.
+- Gunship weapons: The gunships use a 20 mm gatling, a 40 mm cannon, a 105 mm howitzer, guided missiles, glide bombs, strike drones and thermite drones, depending on the aircraft.
+- Languages: English and Spanish.
+- Setting: Fiction. All factions, places and events are invented.
+- Publisher: Nomad Tracker LLC.
+
+## Pages
+
+- [Home](https://gotzonza.github.io/gunship-war/): the game, aircraft, weapons and battlefields
+- [Help](https://gotzonza.github.io/gunship-war/help.html): controls, outpost defense, purchases, refunds, ads, iCloud
+- [Privacy policy](https://gotzonza.github.io/gunship-war/privacy.html)
+- [Terms of use](https://gotzonza.github.io/gunship-war/terms.html)
+- [Full text for language models](https://gotzonza.github.io/gunship-war/llms-full.txt)
+
+## Español
+
+- [Portada](https://gotzonza.github.io/gunship-war/es/), [Ayuda](https://gotzonza.github.io/gunship-war/es/help.html), [Privacidad](https://gotzonza.github.io/gunship-war/es/privacy.html), [Términos](https://gotzonza.github.io/gunship-war/es/terms.html)
+
+Contact: hello@thenomadtracker.com

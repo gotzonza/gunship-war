@@ -1,0 +1,136 @@
+# Gunship War: Drone Air Strike
+
+> Gunship War: Drone Air Strike is an air support and outpost defense game. You watch the battlefield through a black-and-white thermal camera and fire from an aircraft. For iPhone and iPad, free to play, offline. Coming soon to the App Store (not available yet). Fiction.
+
+## Facts
+
+- Platform: Gunship War is for iPhone and iPad with iOS or iPadOS 17 or later.
+- Release: Gunship War is coming soon to the App Store. It is not available yet.
+- Price: Gunship War is free to play, with optional in-app purchases: three coin packs and a one-time Double coins purchase.
+- Ads: There are no forced ads. Rewarded videos only play if you ask for one.
+- Offline: Gunship War is single player and can be played offline. Videos and purchases need a connection.
+- Battlefields: Gunship War has 11 battlefields, including a firing range for learning.
+- Waves: You hold each operation for 10 waves, and can then keep fighting for a record.
+- Difficulty: There are two difficulties, Normal and Hard. Hard pays 30% more coins.
+- Aircraft: There are four aircraft: a drone carrier and light, medium and heavy gunships.
+- Gunship weapons: The gunships use a 20 mm gatling, a 40 mm cannon, a 105 mm howitzer, guided missiles, glide bombs, strike drones and thermite drones, depending on the aircraft.
+- Languages: English and Spanish.
+- Setting: Fiction. All factions, places and events are invented.
+- Publisher: Nomad Tracker LLC.
+
+## Pages
+
+- [Home](https://gotzonza.github.io/gunship-war/): the game, aircraft, weapons and battlefields
+- [Help](https://gotzonza.github.io/gunship-war/help.html): controls, outpost defense, purchases, refunds, ads, iCloud
+- [Privacy policy](https://gotzonza.github.io/gunship-war/privacy.html)
+- [Terms of use](https://gotzonza.github.io/gunship-war/terms.html)
+- [Full text for language models](https://gotzonza.github.io/gunship-war/llms-full.txt)
+
+## Español
+
+- [Portada](https://gotzonza.github.io/gunship-war/es/), [Ayuda](https://gotzonza.github.io/gunship-war/es/help.html), [Privacidad](https://gotzonza.github.io/gunship-war/es/privacy.html), [Términos](https://gotzonza.github.io/gunship-war/es/terms.html)
+
+Contact: hello@thenomadtracker.com
+
+## Aircraft
+
+- Drone carrier (from the start): no guns; grenadier, impact and thermite drones that hunt on their own.
+- Light gunship (from the start): 20 mm gatling, 40 mm cannon, strike drones; missiles and thermite can be added.
+- Medium gunship (unlock with coins): adds the 105 mm howitzer.
+- Heavy gunship (unlock with coins): every gunship weapon, including glide bombs.
+
+## Battlefields
+
+- Firing range (clear): One track and four target lines. The place to learn.
+- Line Zero (rain): Ploughed fields and shattered tree lines. The assault comes head-on.
+- The frozen lake (snow): An island in the middle of the ice. They come from everywhere.
+- The bridge (fog): One river, one bridge, two fords. Catch them at the crossing.
+- The airfield (blizzard): Concrete and open plain. You see them far off, and they come fast.
+- The quarry (clear): The post sits at the bottom. They come down three ramps.
+- Broken Village (rain): Ruined streets and orchards. Three approaches to watch.
+- The fuel depot (clear): Lanes between fuel tanks. Mind where you aim.
+- The rail yard (snow): Parked trains block your view. Find the angle.
+- Plant 9 (clear): Halls, silos and fuel tanks. They close in from every side.
+- The burnt forest (fog): Three firebreaks among black trunks, and embers that fool the sensor.
+
+## Enemies and support
+
+Enemies include infantry, vehicles, snipers, mortars, artillery, jammers, decoys, helicopters and anti-air. The player can call reinforcements, rocket salvos, artillery and minefields with points earned in battle. Friendly fire is possible.
+
+## Questions and answers
+
+### How do I aim and fire?
+
+Drag to aim. Choose a weapon on the bar at the bottom and hold FIRE; you can correct your aim with the same finger. Pinch to zoom in and out. For moving targets, fire at the lead marker, ahead of the vehicle.
+
+### How do I use drones?
+
+Tap the drone on the weapon bar, put your target inside the circle and tap SEND. The drone attacks on its own. With the thermite drone, press, drag and release to draw a line of fire. It burns your own troops too.
+
+### How do I defend the outpost?
+
+Watch the direction called out before each wave. Use the cannon against infantry before it reaches the trench, and impact drones or missiles against armour. Hunt artillery first, because it fires from far away. A sniper looks slightly colder than the ground, so zoom in. Upgrade the outpost and its defenders between missions.
+
+### How do I call for support?
+
+Tap the antenna button and pick reinforcements, rockets, artillery or mines. It costs points earned in the mission. Rockets and artillery hurt anyone under them, including your side.
+
+### What do I do when anti-air locks on?
+
+Tap the red mark and destroy the vehicle before the countdown ends. If a missile is already coming, tap FLARES. Flares and in-flight repair are bought beforehand with coins and are used up.
+
+### Can I change the controls?
+
+Yes, in Settings: sensitivity, aim assist, left-handed mode, inverted vertical axis, zoom buttons and haptics. You can also choose the sight colour, whether heat shows white or black, and reduce motion or flashes.
+
+### Can I leave a mission and come back?
+
+Yes. Choose Save and quit in the pause menu and continue later on the same device.
+
+### What can I buy?
+
+Three coin packs and Double coins, a one-time purchase that doubles the coins you earn by playing. It does not double menu videos or coin packs. The price is shown before you confirm. Everything in the game can also be earned by playing.
+
+### My purchase says it is waiting for approval
+
+Your account needs an adult to approve purchases (Ask to Buy). Once they approve it, the purchase arrives by itself. You do not need to buy it again.
+
+### I paid and did not get it
+
+Check that you are online, then close the game and open it again: anything paid for and not yet delivered is delivered when it opens. If Double coins is still missing, tap Restore purchases in Settings. If that does not work, write to us.
+
+### How do I restore my purchases?
+
+Open Settings and tap Restore purchases, signed in with the same Apple ID. This brings back Double coins. Coin packs are used up once delivered, so they cannot be restored; your coin balance travels with your progress through iCloud.
+
+### How do I get a refund?
+
+Apple handles all refunds at reportaproblem.apple.com. If Apple refunds a coin pack, those coins are taken back. If it refunds Double coins, coins are no longer doubled.
+
+### Do I have to watch ads?
+
+No. No ad ever plays unless you ask for it. After a mission you can watch a video to double its coins, and from the coins screen you can watch up to three a day for 250 coins each. A video may not always be available.
+
+### How does iCloud work?
+
+If iCloud is on, your coins, upgrades, unlocked aircraft and operations and records are kept in your own iCloud and combined across your iPhone and iPad using the same Apple ID. It can take a few minutes. Settings and an unfinished mission stay on the device where you left them.
+
+### What happens without iCloud?
+
+Your progress, including purchased coins, is stored only on that device. Deleting the game deletes it.
+
+### Can I play offline?
+
+Yes. You need a connection only to buy, to restore a purchase or to watch a video.
+
+### The game is slow or the device gets hot
+
+In Settings, lower the graphics quality. Low runs at 30 frames per second, uses less battery and runs cooler.
+
+### What do I need to play?
+
+An iPhone with iOS 17 or later, or an iPad with iPadOS 17 or later.
+
+## Data handling (summary)
+
+No own servers, accounts or analytics. Progress stays on the device and, if enabled, in the player's iCloud. Google AdMob serves optional rewarded videos, preloaded in menus, with non-personalised ads; Google receives data such as IP address and device identifiers. See the privacy policy for the full text: https://gotzonza.github.io/gunship-war/privacy.html
