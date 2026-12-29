@@ -24,6 +24,7 @@
 - [Help](https://gotzonza.github.io/gunship-war/help.html): controls, outpost defense, purchases, refunds, ads, iCloud
 - [Privacy policy](https://gotzonza.github.io/gunship-war/privacy.html)
 - [Terms of use](https://gotzonza.github.io/gunship-war/terms.html)
+- [Third-party licenses](https://gotzonza.github.io/gunship-war/licenses.html)
 - [Full text for language models](https://gotzonza.github.io/gunship-war/llms-full.txt)
 
 Contact: hello@thenomadtracker.com
